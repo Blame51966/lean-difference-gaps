@@ -1,0 +1,6 @@
+name = "DifferenceGaps"
+version = "1.0.0"
+defaultTargets = ["DifferenceGaps"]
+
+[[lean_lib]]
+name = "DifferenceGaps"
